@@ -1,5 +1,5 @@
-import { allAssets } from "@/galois/assets";
-import type { Asset } from "@/galois/lang";
+import { allAssets } from "@flyskypie/biomes-galois-core/assets";
+import type { Asset } from "@flyskypie/biomes-aql-utils";
 import { Select } from "antd";
 import "antd/dist/antd.css";
 import React from "react";
