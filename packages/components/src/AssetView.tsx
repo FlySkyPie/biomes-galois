@@ -1,15 +1,7 @@
-import { getAsset } from "@/galois/assets";
-import { GeometryComponent } from "@/galois/components/GeometryComponent";
-import { GLTFComponent } from "@/galois/components/GLTFComponent";
-import {
-  dataIsError,
-  ReactDataLoadingOrError,
-  renderError,
-} from "@/galois/components/helpers/DataLoadingOrError";
-import { ReloadCountContext } from "@/galois/components/helpers/ReloadButton";
-import { JsonComponent } from "@/galois/components/JsonComponent";
-import { MeshComponent } from "@/galois/components/MeshComponent";
-import { PNGComponent } from "@/galois/components/PNGComponent";
+import { createContext, useContext } from "react";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { getAsset } from "@flyskypie/biomes-galois-core/assets";
 import type {
   AssetDataMap,
   AssetKind,
@@ -17,10 +9,20 @@ import type {
   DataOf,
   FloraItemMeshData,
   GlassItemMeshData,
-} from "@/galois/interface/types/data";
-import * as l from "@/galois/lang";
-import type { BuildAssetFn } from "@/galois/server/interface";
-import { createContext, useContext } from "react";
+} from "@flyskypie/biomes-galois-core/interface/types/data";
+
+import { GeometryComponent } from "./GeometryComponent";
+import { GLTFComponent } from "./GLTFComponent";
+import {
+  dataIsError,
+  ReactDataLoadingOrError,
+  renderError,
+} from "./helpers/DataLoadingOrError";
+import { ReloadCountContext } from "./helpers/ReloadButton";
+import { JsonComponent } from "./JsonComponent";
+import { MeshComponent } from "./MeshComponent";
+import { PNGComponent } from "./PNGComponent";
+import type { BuildAssetFn } from "./server";
 
 const BuildAssetContext = createContext<{
   buildAssetFn?: BuildAssetFn;

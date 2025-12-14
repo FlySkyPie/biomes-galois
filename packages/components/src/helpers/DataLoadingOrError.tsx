@@ -1,13 +1,13 @@
+import { useEffect, useState } from "react";
 import type {
   AssetDataWithKind,
   AssetKind,
   DataOf,
   ErrorData,
-} from "@/galois/interface/types/data";
-import type * as l from "@/galois/lang";
-import type { BuildAssetFn } from "@/galois/server/interface";
-import * as React from "react";
-import { useEffect, useState } from "react";
+} from "@flyskypie/biomes-galois-core/interface/types/data";
+import type * as l from "@flyskypie/biomes-aql-utils";
+
+import type { BuildAssetFn } from "../server";
 
 export function dataIsError(data: any): data is ErrorData {
   return data?.kind === "Error";

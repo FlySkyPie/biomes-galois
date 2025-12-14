@@ -1,4 +1,4 @@
-import { Highlight } from "@/galois/components/Highlight";
+import { Highlight } from "./Highlight";
 import React from "react";
 
 export const JsonComponent: React.FunctionComponent<{ data: any }> = ({

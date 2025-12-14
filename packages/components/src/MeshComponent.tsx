@@ -4,13 +4,13 @@ import {
   makeGroupGeometryFromBase64,
   makeVoxelGeometryFromBase64,
   makeWireframeGeometryFromBase64,
-} from "@/galois/components/helpers/geometry";
+} from "./helpers/geometry";
 import {
   makeBufferTextureFromBase64,
   makeColorMap,
   makeColorMapArray,
-} from "@/galois/components/helpers/materials";
-import { Scene } from "@/galois/components/Scene";
+} from "./helpers/materials";
+import { Scene } from "./Scene";
 import type {
   BlockAtlasData,
   BlockItemMeshData,
@@ -26,32 +26,32 @@ import type {
   VoxelMeshData,
   WaterMeshData,
   WireframeMeshData,
-} from "@/galois/interface/types/data";
+} from "@flyskypie/biomes-galois-core/interface/types/data";
 import {
   makeBlocksMaterial,
   updateBlocksMaterial,
-} from "@/gen/galois/shaders/blocks";
-import { makeBlockItemMaterial } from "@/gen/galois/shaders/block_item";
+} from "@flyskypie/biomes-galois-shader/blocks";
+import { makeBlockItemMaterial } from "@flyskypie/biomes-galois-shader/block_item";
 import {
   makeFloraeMaterial,
   updateFloraeMaterial,
-} from "@/gen/galois/shaders/florae";
+} from "@flyskypie/biomes-galois-shader/florae";
 import {
   makeFloraItemMaterial,
   updateFloraItemMaterial,
-} from "@/gen/galois/shaders/flora_item";
+} from "@flyskypie/biomes-galois-shader/flora_item";
 import {
   makeGlassMaterial,
   updateGlassMaterial,
-} from "@/gen/galois/shaders/glass";
+} from "@flyskypie/biomes-galois-shader/glass";
 import {
   makeVoxelsMaterial,
   updateVoxelsMaterial,
-} from "@/gen/galois/shaders/voxels";
+} from "@flyskypie/biomes-galois-shader/voxels";
 import {
   makeWaterMaterial,
   updateWaterMaterial,
-} from "@/gen/galois/shaders/water";
+} from "@flyskypie/biomes-galois-shader/water";
 import { Checkbox } from "antd";
 import React from "react";
 import * as THREE from "three";

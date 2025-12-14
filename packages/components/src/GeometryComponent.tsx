@@ -1,13 +1,14 @@
-import { makeBlockGeometryFromBase64 } from "@/galois/components/helpers/geometry";
-import { JsonComponent } from "@/galois/components/JsonComponent";
-import { Scene } from "@/galois/components/Scene";
-import type { BlockGeometryBufferData } from "@/galois/interface/types/data";
+import { Checkbox } from "antd";
+import * as THREE from "three";
 import {
   makeBlockGeometryMaterial,
   updateBlockGeometryMaterial,
-} from "@/gen/galois/shaders/block_geometry";
-import { Checkbox } from "antd";
-import * as THREE from "three";
+} from "@flyskypie/biomes-galois-shader/block_geometry";
+
+import type { BlockGeometryBufferData } from "@flyskypie/biomes-galois-core/interface/types/data";
+import { makeBlockGeometryFromBase64 } from "./helpers/geometry";
+import { JsonComponent } from "./JsonComponent";
+import { Scene } from "./Scene";
 
 type GeometryBufferData = BlockGeometryBufferData;
 
