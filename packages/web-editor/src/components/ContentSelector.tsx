@@ -1,12 +1,13 @@
-import type { AssetServerConnection } from "@/galois/editor/view/api";
-import type { ContentPage } from "@/galois/editor/view/editor_content";
-import { getEditorAssets } from "@/galois/editor/view/editor_content";
-import type { TreeNode } from "@/galois/editor/view/trie_split";
 import { DownOutlined } from "@ant-design/icons";
 import { Tree } from "antd";
-import "antd/dist/antd.css";
 import type { DataNode } from "rc-tree/lib/interface";
 import React, { useEffect } from "react";
+import "antd/dist/antd.css";
+
+import type { AssetServerConnection } from "../api";
+import type { ContentPage } from "../editor_content";
+import { getEditorAssets } from "../editor_content";
+import type { TreeNode } from "../trie_split";
 
 // Converts our abstract "editor assets tree" into a Ant Design tree ready
 // for presentation as a UI tree component.

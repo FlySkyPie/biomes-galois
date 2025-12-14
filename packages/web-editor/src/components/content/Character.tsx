@@ -1,21 +1,23 @@
-import type { PaletteOption } from "@/galois/assets/color_palettes";
-import { colorPaletteDefs } from "@/galois/assets/color_palettes";
+import { Select } from "antd";
+import { useContext, useState } from "react";
 
+import type { PaletteOption } from "@flyskypie/biomes-galois-core/assets/color_palettes";
+import { colorPaletteDefs } from "@flyskypie/biomes-galois-core/assets/color_palettes";
 import {
   animatedcharacterMeshFromWearables,
   characterAnimationsGltf,
-} from "@/galois/assets/wearables";
-import { GLTFComponent } from "@/galois/components/GLTFComponent";
+} from "@flyskypie/biomes-galois-core/assets/wearables";
+import type { GLBData, GLTFData } from "@flyskypie/biomes-galois-core/interface/types/data";
+
+import { GLTFComponent } from "@galois/components/GLTFComponent";
 import {
   ReactDataLoadingOrError,
   dataIsError,
   renderError,
-} from "@/galois/components/helpers/DataLoadingOrError";
-import { ReloadCountContext } from "@/galois/components/helpers/ReloadButton";
-import type { GLBData, GLTFData } from "@/galois/interface/types/data";
-import type { BuildAssetFn } from "@/galois/server/interface";
-import { Select } from "antd";
-import { useContext, useState } from "react";
+} from "@galois/components/helpers/DataLoadingOrError";
+import { ReloadCountContext } from "@galois/components/helpers/ReloadButton";
+
+import type { BuildAssetFn } from "../../server";
 
 export function CharacterContent({
   buildAssetFn,

@@ -1,5 +1,6 @@
-import { clientApi } from "@/galois/editor/view/api";
 import { useState } from "react";
+
+import { clientApi } from "./mock-api";
 
 export const getWorkspaceDirectoryOpenState = (
   workspaceOpened: (x: string) => void

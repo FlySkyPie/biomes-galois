@@ -1,4 +1,4 @@
-import type { BuildAssetFn } from "@/galois/server/interface";
+import type { BuildAssetFn } from "./server";
 
 interface LoadResult {
   canceled: boolean;
@@ -34,10 +34,3 @@ interface ServerApi {
 }
 
 export type Api = FileApi & ServerApi;
-
-export function clientApi() {
-  if (typeof window === "undefined") {
-    throw new Error("Attempt to use client API outside of window");
-  }
-  return (window as any).api as Api;
-}

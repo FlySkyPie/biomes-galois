@@ -1,9 +1,10 @@
-import type { AssetServerConnection } from "@/galois/editor/view/api";
-import { clientApi } from "@/galois/editor/view/api";
-import { Content } from "@/galois/editor/view/components/Content";
-import { ContentSelector } from "@/galois/editor/view/components/ContentSelector";
-import type { ContentPage } from "@/galois/editor/view/editor_content";
 import React, { useEffect, useState } from "react";
+
+import type { AssetServerConnection } from "../api";
+import { clientApi } from "../mock-api";
+import { Content } from "./Content";
+import { ContentSelector } from "../components/ContentSelector";
+import type { ContentPage } from "../editor_content";
 
 export const Workspace: React.FunctionComponent<{
   workspaceDir: string;

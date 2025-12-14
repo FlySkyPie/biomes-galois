@@ -1,11 +1,13 @@
+import "antd/dist/antd.css";
+import React from "react";
+
 import {
   reloadCountAndButton,
   ReloadCountContext,
-} from "@/galois/components/helpers/ReloadButton";
-import type { AssetServerConnection } from "@/galois/editor/view/api";
-import type { ContentPage } from "@/galois/editor/view/editor_content";
-import "antd/dist/antd.css";
-import React from "react";
+} from "@galois/components/helpers/ReloadButton";
+
+import type { AssetServerConnection } from "../api";
+import type { ContentPage } from "../editor_content";
 
 export const Content: React.FunctionComponent<{
   selectedContentPage?: ContentPage;

@@ -1,7 +1,7 @@
 html,
 body {
   margin: 0;
-  color: white;
+  color : white;
 }
 
 h1,
@@ -10,50 +10,70 @@ h3 {
   color: white;
 }
 
-.top-level-with-workspace {
-  display: flex;
-  flex-direction: column;
+#app {
+  height: 100vh;
+}
+
+.top-level {
   height: 100%;
+}
+
+.content {
+  height: 100%;
+}
+
+.character {
+  height: 100%;
+}
+
+.scene {
+  height: 100%;
+}
+
+.top-level-with-workspace {
+  display       : flex;
+  flex-direction: column;
+  height        : 100%;
 }
 
 .top-level-with-workspace .main-pane {
   position: relative;
-  display: flex;
-  height: 100%;
+  display : flex;
+  height  : 100%;
 }
 
 .workspace {
   position: absolute;
-  display: flex;
-  height: 100%;
-  width: 100%;
+  display : flex;
+  height  : 100%;
+  width   : 100%;
 }
 
 .left {
-  width: 350px;
-  overflow-y: scroll;
+  width           : 350px;
+  overflow-y      : scroll;
   background-color: rgb(54 57 63);
-  color: white;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5em;
-  flex: 0 0 350px;
+  color           : white;
+  padding         : 20px;
+  display         : flex;
+  flex-direction  : column;
+  gap             : 0.5em;
+  flex            : 0 0 350px;
 }
 
 .right {
-  flex: 1;
+  flex            : 1;
   background-color: rgb(54 57 63);
-  position: relative;
+  position        : relative;
 }
 
 .top-level-with-workspace .status-bar {
-  height: max-content;
+  height          : max-content;
   background-color: rgb(40 40 40);
-  display: flex;
-  align-items: center;
-  padding-left: 1em;
-  padding-right: 1em;
+  display         : flex;
+  align-items     : center;
+  padding-left    : 1em;
+  padding-right   : 1em;
 }
 
 /*
@@ -65,13 +85,13 @@ h3 {
 }
 
 .asset-selector .ant-tree-node-content-wrapper:hover {
-  opacity: 0.8;
+  opacity         : 0.8;
   background-color: rgb(24 27 23);
 }
 
 .asset-selector .ant-tree {
   background: transparent;
-  color: white;
+  color     : white;
 }
 
 /* The following settings ensure the and design tree expand/collapse
@@ -87,13 +107,13 @@ h3 {
 }
 
 .top-nav {
-  left: 20px;
-  top: 20px;
-  display: flex;
+  left    : 20px;
+  top     : 20px;
+  display : flex;
   position: absolute;
-  z-index: 2;
-  width: 40vw;
-  height: 100px;
+  z-index : 2;
+  width   : 40vw;
+  height  : 100px;
 }
 
 .status {
@@ -101,42 +121,42 @@ h3 {
 }
 
 div.editor-content {
-  position: absolute;
+  position        : absolute;
   background-color: rgb(50 53 58);
-  color: white;
-  text-align: center;
-  width: 100%;
-  height: 100%;
+  color           : white;
+  text-align      : center;
+  width           : 100%;
+  height          : 100%;
 }
 
 div.error {
-  text-align: left;
-  display: flex;
+  text-align    : left;
+  display       : flex;
   flex-direction: column;
-  gap: 0.9em;
-  font-size: large;
-  padding: 2em;
+  gap           : 0.9em;
+  font-size     : large;
+  padding       : 2em;
 }
 
 div.editor-content .reload-button {
   position: absolute;
-  right: 20px;
-  top: 20px;
+  right   : 20px;
+  top     : 20px;
 }
 
 div.panes {
-  display: flex;
+  display   : flex;
   overflow-y: hidden;
-  position: absolute;
-  height: 100%;
-  width: 100%;
+  position  : absolute;
+  height    : 100%;
+  width     : 100%;
 }
 
 div.texture-pane {
   background-color: rgb(50 53 58);
-  padding-top: 32px;
-  overflow-y: scroll;
-  flex: 0 0 250px;
+  padding-top     : 32px;
+  overflow-y      : scroll;
+  flex            : 0 0 250px;
 }
 
 div.texture-pane div.material-name {
@@ -144,12 +164,12 @@ div.texture-pane div.material-name {
 }
 
 div.texture-pane img {
-  width: 128px;
-  height: 128px;
-  margin: 32px;
+  width          : 128px;
+  height         : 128px;
+  margin         : 32px;
   image-rendering: pixelated;
-  box-shadow: 0 0 20px rgb(27 28 33);
-  cursor: pointer;
+  box-shadow     : 0 0 20px rgb(27 28 33);
+  cursor         : pointer;
 }
 
 div.texture-pane .ant-input-group {
@@ -157,10 +177,10 @@ div.texture-pane .ant-input-group {
 }
 
 div.preview-pane {
-  display: flex;
-  flex-direction: column;
+  display        : flex;
+  flex-direction : column;
   justify-content: center;
-  flex: 1;
+  flex           : 1;
 }
 
 div.preview-pane div.preview-options {
@@ -168,8 +188,8 @@ div.preview-pane div.preview-options {
 }
 
 div.preview-options .ant-radio-button-wrapper {
-  padding: 0 50px;
-  line-height: 32px;
+  padding       : 0 50px;
+  line-height   : 32px;
   text-transform: uppercase;
 }
 
@@ -179,29 +199,29 @@ div.preview-options .ant-radio-button-wrapper-checked {
 
 .scene {
   flex-grow: 1;
-  overflow: hidden;
+  overflow : hidden;
 }
 
 .scene canvas {
-  width: 100%;
+  width : 100%;
   height: 100%;
 }
 
 div.ui-overlay {
-  color: white;
-  text-align: left;
-  border-radius: 25px;
+  color           : white;
+  text-align      : left;
+  border-radius   : 25px;
   background-color: rgb(0 0 0 / 50%);
-  padding: 30px;
+  padding         : 30px;
 }
 
 div.scene div.options {
-  position: absolute;
-  left: 50px;
-  top: 80px;
-  display: flex;
+  position      : absolute;
+  left          : 50px;
+  top           : 80px;
+  display       : flex;
   flex-direction: column;
-  row-gap: 1em;
+  row-gap       : 1em;
 }
 
 div.scene div.options span.label {
@@ -209,12 +229,12 @@ div.scene div.options span.label {
 }
 
 div.character div.character-options {
-  position: absolute;
-  right: 50px;
-  top: 80px;
-  display: flex;
+  position      : absolute;
+  right         : 50px;
+  top           : 80px;
+  display       : flex;
   flex-direction: column;
-  row-gap: 1em;
+  row-gap       : 1em;
 }
 
 div.character-options .ant-select {
@@ -230,15 +250,15 @@ div.scene .ant-checkbox-wrapper {
 }
 
 .panes button.ant-btn {
-  text-transform: uppercase;
-  height: 36px;
-  width: 180px;
-  margin: 4px 0;
-  padding: 0 40px;
-  color: black;
+  text-transform : uppercase;
+  height         : 36px;
+  width          : 180px;
+  margin         : 4px 0;
+  padding        : 0 40px;
+  color          : black;
   background-clip: padding-box;
-  text-align: center;
-  cursor: pointer;
+  text-align     : center;
+  cursor         : pointer;
 }
 
 /*
@@ -247,12 +267,12 @@ div.scene .ant-checkbox-wrapper {
 
 .status-bar .workspace-folder {
   padding: 0.2em 0.5em;
-  margin: 0.3em;
-  cursor: pointer;
+  margin : 0.3em;
+  cursor : pointer;
 }
 
 .status-bar .workspace-folder:hover {
-  border-radius: 0.3em;
+  border-radius   : 0.3em;
   background-color: rgb(24 27 23);
 }
 
@@ -261,24 +281,24 @@ div.scene .ant-checkbox-wrapper {
  */
 
 .select-workspace {
-  position: absolute;
+  position        : absolute;
   background-color: rgb(54 57 63);
-  width: 100%;
-  height: 100%;
+  width           : 100%;
+  height          : 100%;
 }
 
 .select-workspace .select-workspace-content {
-  display: flex;
+  display       : flex;
   flex-direction: column;
-  gap: 3em;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  margin-right: -50%;
-  transform: translate(-50%, -50%);
+  gap           : 3em;
+  position      : absolute;
+  top           : 50%;
+  left          : 50%;
+  margin-right  : -50%;
+  transform     : translate(-50%, -50%);
 }
 
 .select-workspace .instructions {
   font-size: 16px;
-  width: 30em;
+  width    : 30em;
 }

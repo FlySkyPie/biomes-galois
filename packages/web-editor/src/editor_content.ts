@@ -1,16 +1,17 @@
-import { matchingAssets } from "@/galois//assets";
-import { colorPaletteDefs } from "@/galois/assets/color_palettes";
+import type * as l from "@flyskypie/biomes-aql-utils";
 
-import { animatedGltfEntries } from "@/galois/assets/npcs";
-import { placeableGltfEntries } from "@/galois/assets/placeables";
-import { animatedcharacterMeshFromWearables } from "@/galois/assets/wearables";
-import { AssetView } from "@/galois/components/AssetView";
-import type { AssetServerConnection } from "@/galois/editor/view/api";
-import { createBlocksAssets } from "@/galois/editor/view/components/blocks";
-import { CharacterContent } from "@/galois/editor/view/components/content/Character";
-import { trieSplitBySlash } from "@/galois/editor/view/trie_split";
-import type * as l from "@/galois/lang";
-import type { BuildAssetFn } from "@/galois/server/interface";
+import { matchingAssets } from "@flyskypie/biomes-galois-core/assets";
+import { colorPaletteDefs } from "@flyskypie/biomes-galois-core/assets/color_palettes";
+import { animatedGltfEntries } from "@flyskypie/biomes-galois-core/assets/npcs";
+import { placeableGltfEntries } from "@flyskypie/biomes-galois-core/assets/placeables";
+import { animatedcharacterMeshFromWearables } from "@flyskypie/biomes-galois-core/assets/wearables";
+import { AssetView } from "@galois/components/AssetView";
+
+import type { BuildAssetFn } from "./server";
+import type { AssetServerConnection } from "./api";
+import { createBlocksAssets } from "./components/blocks";
+import { CharacterContent } from "./components/content/Character";
+import { trieSplitBySlash } from "./trie_split";
 
 // This file contains logic on determining the set of content that will be
 // visible in the editor. The results are returned in the form of a tree,
@@ -76,9 +77,9 @@ function characterContent(): ContentPage {
 async function getBlockAssetEntries(
   assetServer: AssetServerConnection
 ): Promise<PathContentPagePair[]> {
-  const textures = await assetServer.glob(/blocks\/textures\/[^\/]*\.png/);
+  const textures = await assetServer.glob(/blocks\/textures\/[^/]*\.png/);
   const sharedTextures = await assetServer.glob(
-    /blocks\/textures\/shared\/[^\/.]*\.png/
+    /blocks\/textures\/shared\/[^/.]*\.png/
   );
   return createBlocksAssets(textures, sharedTextures).map(([name, block]) => [
     name,

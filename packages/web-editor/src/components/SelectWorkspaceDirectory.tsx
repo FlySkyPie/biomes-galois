@@ -1,6 +1,7 @@
-import { clientApi } from "@/galois/editor/view/api";
 import { Button } from "antd";
 import React, { useState } from "react";
+
+import { clientApi } from "../mock-api";
 
 export const SelectWorkspaceDirectory: React.FunctionComponent<{
   setWorkspaceDir: (x: string) => void;

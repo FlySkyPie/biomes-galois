@@ -1,6 +1,6 @@
-import { colorIDs } from "@/galois/assets/blocks";
-import { shapeIndex } from "@/galois/assets/shapes";
-import * as l from "@/galois/lang";
+import { colorIDs } from "@flyskypie/biomes-galois-core/assets/blocks";
+import { shapeIndex } from "@flyskypie/biomes-galois-core/assets/shapes";
+import * as l from "@flyskypie/biomes-aql-utils";
 import { assert } from "chai";
 
 interface BlockSampleDef {
