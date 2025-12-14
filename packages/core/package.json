@@ -1,0 +1,44 @@
+{
+  "name": "@flyskypie/biomes-galois-core",
+  "version": "0.1.0",
+  "description": "Galois core module forked from Biomes project.",
+  "scripts": {
+    "build": "tsdown"
+  },
+  "type": "module",
+  "exports": {
+    "./assets": {
+      "types": "./dist/assets/index.d.mts",
+      "import": "./dist/assets/index.mjs",
+      "require": "./dist/assets/index.cjs"
+    },
+    "./assets/*": {
+      "types": "./dist/assets/*.d.mts",
+      "import": "./dist/assets/*.mjs",
+      "require": "./dist/assets/*.cjs"
+    },
+    "./interface/*": {
+      "types": "./dist/interface/*.d.mts",
+      "import": "./dist/interface/*.mjs",
+      "require": "./dist/interface/*.cjs"
+    }
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@flyskypie/biomes-aql-utils": "^0.2.4",
+    "assert": "^2.0.0",
+    "chai": "^4.3.4",
+    "yargs": "^17.5.1",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/assert": "^1.5.11",
+    "@types/chai": "^4.3.0",
+    "@types/node": "^20.0.0",
+    "@types/yargs": "^17.0.24",
+    "@types/lodash": "^4.14.194",
+    "tsdown": "^0.16.5",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@10.22.0"
+}

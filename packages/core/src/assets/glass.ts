@@ -1,6 +1,7 @@
-import { colorIDs } from "@/galois/assets/blocks";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
 import { assert } from "chai";
+
+import { colorIDs } from "./blocks";
 
 type GlassName = keyof typeof glassDefs & keyof typeof glassIDs;
 

@@ -5,8 +5,8 @@
 // to have artist-specified content in the output generated wearables_list.ts,
 // instead of the static definitions found here today.
 
-import type { PaletteOption } from "@/shared/asset_defs/color_palettes";
-import type { CharacterWearableSlot } from "@/shared/asset_defs/wearables_list";
+import type { PaletteOption } from "../utilities/asset_defs/color_palettes";
+import type { CharacterWearableSlot } from "../utilities/asset_defs/wearables_list";
 
 export interface CharacterWearable {
   name: string;

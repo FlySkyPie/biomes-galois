@@ -1,12 +1,14 @@
-import type { PaletteOption } from "@/galois/assets/color_palettes";
+import { compact } from "lodash";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { CharacterWearableSlotIds } from "../utilities/asset_defs/wearables_list";
+
+import type { PaletteOption } from "./color_palettes";
 import {
   getColorEntry,
   paletteReplaceRange,
-} from "@/galois/assets/color_palettes";
-import type { CharacterWearable } from "@/galois/assets/wearables_list";
-import * as l from "@/galois/lang";
-import { CharacterWearableSlotIds } from "@/shared/asset_defs/wearables_list";
-import { compact } from "lodash";
+} from "./color_palettes";
+import type { CharacterWearable } from "./wearables_list";
 
 type SkeletonData = [string, SkeletonData[]];
 export const characterSkeletonData: [string, SkeletonData[]] = [

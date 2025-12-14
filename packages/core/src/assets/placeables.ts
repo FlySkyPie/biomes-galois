@@ -1,16 +1,16 @@
+import * as l from "@flyskypie/biomes-aql-utils";
 import type {
   ColorDescriptor,
   PaletteKey,
-} from "@/galois/assets/color_palettes";
+} from "./color_palettes";
 
-import { euler2Quat } from "@/galois/assets/helpers";
-import type { ItemMeshProperties } from "@/galois/assets/item_meshes";
+import { euler2Quat } from "./helpers";
+import type { ItemMeshProperties } from "./item_meshes";
 import {
   itemMeshFromProperty,
   loadVox,
   namedAffineTransforms,
-} from "@/galois/assets/item_meshes";
-import * as l from "@/galois/lang";
+} from "./item_meshes";
 
 // Most of our placeable assets are made where the .blend file animations are
 // scaled by 1/16th (0.0625) from how they appear in MagicaVoxel. For example,

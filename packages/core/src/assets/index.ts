@@ -1,25 +1,26 @@
-import * as audio from "@/galois/assets/audio";
-import * as blocks from "@/galois/assets/blocks";
-import * as color_palettes from "@/galois/assets/color_palettes";
-import * as florae from "@/galois/assets/florae";
-import * as gaia from "@/galois/assets/gaia";
-import * as glass from "@/galois/assets/glass";
-import * as groups from "@/galois/assets/groups";
-import * as icons from "@/galois/assets/icons";
-import * as items from "@/galois/assets/items";
-import * as mapping from "@/galois/assets/mapping";
-import * as npcs from "@/galois/assets/npcs";
-import * as placeable_groups from "@/galois/assets/placeable_groups";
-import * as placeables from "@/galois/assets/placeables";
-import * as scenes from "@/galois/assets/scenes";
-import * as shapers from "@/galois/assets/shapers";
-import * as shapes from "@/galois/assets/shapes";
-import * as terrain from "@/galois/assets/terrain";
-import * as textures from "@/galois/assets/textures";
-import * as water from "@/galois/assets/water";
-import * as wearables from "@/galois/assets/wearables";
-import type * as l from "@/galois/lang";
+import type * as l from "@flyskypie/biomes-aql-utils";
 import { assert } from "chai";
+
+import * as audio from "./audio";
+import * as blocks from "./blocks";
+import * as color_palettes from "./color_palettes";
+import * as florae from "./florae";
+import * as gaia from "./gaia";
+import * as glass from "./glass";
+import * as groups from "./groups";
+import * as icons from "./icons";
+import * as items from "./items";
+import * as mapping from "./mapping";
+import * as npcs from "./npcs";
+import * as placeable_groups from "./placeable_groups";
+import * as placeables from "./placeables";
+import * as scenes from "./scenes";
+import * as shapers from "./shapers";
+import * as shapes from "./shapes";
+import * as terrain from "./terrain";
+import * as textures from "./textures";
+import * as water from "./water";
+import * as wearables from "./wearables";
 
 const assets = new Map<string, l.GeneralNode<string>>();
 

@@ -1,6 +1,7 @@
-import type { WearableParams } from "@/galois/assets/wearables";
-import { animatedcharacterMeshFromWearables } from "@/galois/assets/wearables";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import type { WearableParams } from "./wearables";
+import { animatedcharacterMeshFromWearables } from "./wearables";
 
 type SkeletonData = [string, SkeletonData[]];
 export const mucklingSkeletonData: [string, SkeletonData[]] = [

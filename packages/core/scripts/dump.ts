@@ -1,6 +1,7 @@
-import { getAsset } from "@/galois/assets";
-import * as l from "@/galois/lang";
 import * as yargs from "yargs";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { getAsset } from "../src/assets";
 
 function run() {
   const options = yargs

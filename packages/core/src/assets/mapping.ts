@@ -1,6 +1,8 @@
-import { blockDefs, colorIDs } from "@/galois/assets/blocks";
-import * as l from "@/galois/lang";
-import { mapTextureKey } from "@/shared/map/textures";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { mapTextureKey } from "../utilities/map/textures";
+
+import { blockDefs, colorIDs } from "./blocks";
 
 const mapTextures: [string, l.MapTextureLike][] = [];
 

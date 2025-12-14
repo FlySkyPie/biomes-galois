@@ -1,4 +1,4 @@
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
 import { assert } from "chai";
 
 type BlockName = keyof typeof blockDefs & keyof typeof blockIDs;

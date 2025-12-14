@@ -1,5 +1,6 @@
-import * as color_palettes from "@/galois/assets/color_palettes";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import * as color_palettes from "./color_palettes";
 
 export interface ItemMeshProperties {
   name: string;

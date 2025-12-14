@@ -1,5 +1,6 @@
-import type { AssetPath } from "@/galois/interface/asset_paths";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import type { AssetPath } from "../interface/asset_paths";
 
 export const audioAssets = {
   footsteps: ["audio/footsteps-dirt"],

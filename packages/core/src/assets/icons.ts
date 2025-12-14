@@ -1,16 +1,17 @@
-import { blockDefs } from "@/galois/assets/blocks";
-import { floraDefs } from "@/galois/assets/florae";
-import { glassDefs } from "@/galois/assets/glass";
-import { voxFromProperty } from "@/galois/assets/item_meshes";
-import type { NpcEntry } from "@/galois/assets/npcs";
-import { npcsList, voxForNpc } from "@/galois/assets/npcs";
-import type { PlaceableEntry } from "@/galois/assets/placeables";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { blockDefs } from "./blocks";
+import { floraDefs } from "./florae";
+import { glassDefs } from "./glass";
+import { voxFromProperty } from "./item_meshes";
+import type { NpcEntry } from "./npcs";
+import { npcsList, voxForNpc } from "./npcs";
+import type { PlaceableEntry } from "./placeables";
 import {
   placeablePropertiesByName,
   placeablesList,
-} from "@/galois/assets/placeables";
-import { posedVoxJointMapFromWearableParams } from "@/galois/assets/wearables";
-import * as l from "@/galois/lang";
+} from "./placeables";
+import { posedVoxJointMapFromWearableParams } from "./wearables";
 
 export const axe = l.ToPNG(l.ImageRGBA("icons/axe.png"));
 export const camera = l.ToPNG(l.ImageRGBA("icons/camera.png"));

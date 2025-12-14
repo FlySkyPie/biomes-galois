@@ -1,18 +1,19 @@
-import type { blockIDs } from "@/galois/assets/blocks";
-import { blockAtlas, blockIndex, colorIDs } from "@/galois/assets/blocks";
-import type { floraIDs } from "@/galois/assets/florae";
-import { floraAtlas, floraIndex } from "@/galois/assets/florae";
-import { glassAtlas, glassIndex } from "@/galois/assets/glass";
-import { groupIndex } from "@/galois/assets/groups";
+
+import * as l from "@flyskypie/biomes-aql-utils";
+import type { blockIDs } from "./blocks";
+import { blockAtlas, blockIndex, colorIDs } from "./blocks";
+import type { floraIDs } from "./florae";
+import { floraAtlas, floraIndex } from "./florae";
+import { glassAtlas, glassIndex } from "./glass";
+import { groupIndex } from "./groups";
 import {
   tailoringBoothGroup,
   thermoblasterGroup,
   traditionalShelterFrameGroup,
   workbenchGroup,
-} from "@/galois/assets/placeable_groups";
-import { shapeIDs, shapeIndex } from "@/galois/assets/shapes";
-import { terrainIDs } from "@/galois/assets/terrain";
-import * as l from "@/galois/lang";
+} from "./placeable_groups";
+import { shapeIDs, shapeIndex } from "./shapes";
+import { terrainIDs } from "./terrain";
 
 function write(terrainID: keyof typeof terrainIDs, box: l.BoxLike) {
   return l.Write(

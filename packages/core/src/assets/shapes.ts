@@ -1,4 +1,4 @@
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
 
 function write(v0: [number, number, number], v1: [number, number, number]) {
   return l.BoxMask([[v0, v1]]);

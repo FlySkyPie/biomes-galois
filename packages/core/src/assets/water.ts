@@ -1,4 +1,4 @@
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
 
 function write(value: number, box: l.BoxLike) {
   return l.Write(l.EmptyWaterTensor(), l.BoxMask([box]), value);

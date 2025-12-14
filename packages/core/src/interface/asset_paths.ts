@@ -1,5 +1,5 @@
-import assetVersions from "@/galois/interface/gen/asset_versions.json";
-import staticAssetHostFilePath from "@/galois/interface/gen/static_asset_host.json";
+import assetVersions from "./gen/asset_versions.json";
+import staticAssetHostFilePath from "./gen/static_asset_host.json";
 
 export type AssetPath = keyof (typeof assetVersions)["paths"];
 

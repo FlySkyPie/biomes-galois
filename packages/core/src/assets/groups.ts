@@ -1,8 +1,9 @@
-import { blockIndex } from "@/galois/assets/blocks";
-import { floraIndex } from "@/galois/assets/florae";
-import { glassIndex } from "@/galois/assets/glass";
-import { shapeIndex } from "@/galois/assets/shapes";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { blockIndex } from "./blocks";
+import { floraIndex } from "./florae";
+import { glassIndex } from "./glass";
+import { shapeIndex } from "./shapes";
 
 export const groupIndex = l.ToGroupIndex(
   blockIndex,

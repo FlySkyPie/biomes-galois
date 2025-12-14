@@ -1,5 +1,6 @@
-import { shapeIDs, shapeIndex } from "@/galois/assets/shapes";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { shapeIDs, shapeIndex } from "./shapes";
 
 const pegger = l.ToShaper(shapeIndex, shapeIDs.peg, []);
 

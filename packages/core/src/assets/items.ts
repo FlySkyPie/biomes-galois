@@ -1,5 +1,6 @@
-import { blockIDs } from "@/galois/assets/blocks";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { blockIDs } from "./blocks";
 
 interface Item {
   key: string;

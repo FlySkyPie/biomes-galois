@@ -1,4 +1,4 @@
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
 
 const waterChunkCoords: [number, number][] = [
   [0, 0],

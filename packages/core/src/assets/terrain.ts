@@ -1,8 +1,9 @@
-import { blockIDs } from "@/galois/assets/blocks";
-import { floraIDs } from "@/galois/assets/florae";
-import { glassIDs } from "@/galois/assets/glass";
-import * as l from "@/galois/lang";
-import assert from "assert";
+import * as l from "@flyskypie/biomes-aql-utils";
+import { assert } from "chai";
+
+import { blockIDs } from "./blocks";
+import { floraIDs } from "./florae";
+import { glassIDs } from "./glass";
 
 type IDMap =
   | Record<string, l.BlockID>

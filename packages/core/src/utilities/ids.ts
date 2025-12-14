@@ -1,0 +1,1 @@
+export type BiomesId = number & { readonly "": unique symbol };

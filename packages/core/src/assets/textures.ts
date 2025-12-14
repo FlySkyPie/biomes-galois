@@ -1,6 +1,7 @@
-import { blockDefs } from "@/galois/assets/blocks";
-import { glassDefs } from "@/galois/assets/glass";
-import * as l from "@/galois/lang";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { blockDefs } from "./blocks";
+import { glassDefs } from "./glass";
 
 function toTexture(block: l.Block, side: l.DirLike, tile: "black" | "white") {
   if (tile === "black") {

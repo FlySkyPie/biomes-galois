@@ -1,7 +1,9 @@
-import { shapeIDs } from "@/galois/assets/shapes";
-import { terrainIDs } from "@/galois/assets/terrain";
-import * as l from "@/galois/lang";
-import { BikkieIds } from "@/shared/bikkie/ids";
+import * as l from "@flyskypie/biomes-aql-utils";
+
+import { BikkieIds } from "../utilities/bikkie/ids";
+
+import { shapeIDs } from "./shapes";
+import { terrainIDs } from "./terrain";
 
 function write(
   isomorphism: l.BlockIsomorphism,
